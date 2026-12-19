@@ -1,0 +1,305 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>arnau_portfolio.ipynb — Arnau Muñoz Barrera</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:ital,wght@0,300;0,400;0,500;1,400&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<header class="top">
+  <div class="bar1">
+    <div>
+      <div class="fname">arnau_portfolio.ipynb</div>
+      <div class="ckpt">Last Checkpoint: a few seconds ago (autosaved)</div>
+    </div>
+    <span class="spacer"></span>
+    <div class="kernel" title="Kernel status"><span id="kname">Python 3</span><span class="dot"></span><span id="kstate">idle</span></div>
+  </div>
+  <nav class="menu" id="menu" aria-label="Sections"><a href="#about"><small>01</small>About</a><a href="#experience"><small>02</small>Experience</a><a href="#projects"><small>03</small>Projects</a><a href="#skills"><small>04</small>Skills</a><a href="#certifications"><small>05</small>Certifications</a><a href="#contact"><small>06</small>Contact</a></nav>
+  <div class="tools">
+    <a class="tbtn" href="assets/CV.pdf" download="Arnau-Munoz-Barrera-CV.pdf" title="Save — download my CV" aria-label="Download CV">💾</a>
+    <button class="tbtn" id="connect" title="Insert cell — connect with me" aria-label="Connect with me" aria-haspopup="dialog"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+    <button class="tbtn" title="Move up" id="up" aria-label="Previous cell"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg></button>
+    <button class="tbtn" title="Move down" id="down" aria-label="Next cell"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg></button>
+    <span class="sep"></span>
+    <button class="tbtn" id="restart" title="Restart kernel &amp; clear outputs" aria-label="Restart"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12a8 8 0 1 1-2.34-5.66M20 4v5h-5"/></svg></button>
+    <button id="runAll" class="primary" title="Restart &amp; run all">⏩ Run all</button>
+    <span class="spacer"></span>
+    <button id="theme" title="Toggle light / dark theme">◐ Light</button>
+  </div>
+  <div class="progress" id="progress"></div>
+</header>
+<nav class="rail" id="rail" aria-label="Section progress"></nav>
+
+<main class="nb" id="top">
+
+  <!-- md: title -->
+  <section class="cell md">
+    <div class="prompt"></div>
+    <div class="body hero">
+      <div>
+        <h1><em>Arnau</em> Muñoz Barrera</h1>
+        <p><strong>Data Scientist &amp; Computer Engineer</strong> — AI · ML · Data · Systems. This notebook <em>is</em> the portfolio: every section is computed live. Hit <code>⏩ Run all</code> or press <code>Shift + Enter</code> on any cell.</p>
+        <div class="badges">
+          <span class="badge"><b>M.Sc.</b><i>Data Science</i></span>
+          <span class="badge alt"><b>B.Sc.</b><i>Computer Engineering</i></span>
+          <span class="badge ok"><b>status</b><i>@ Energiot</i></span>
+          <a class="badge" href="https://github.com/arnaumunozbarrera" target="_blank" rel="noreferrer"><b>github</b><i>arnaumunozbarrera</i></a>
+        </div>
+      </div>
+      <img src="assets/me/Selfie.jpg" alt="Arnau Muñoz Barrera" />
+    </div>
+  </section>
+
+  <!-- 1: imports -->
+  <section class="cell code-cell" data-n="1">
+    <div class="prompt in"><span class="lab">In </span>[<b>1</b>]:</div>
+    <div class="body"><button class="run" aria-label="Run cell">▶</button><div class="code"><span class="kw">import</span> <span class="v">pandas</span> <span class="kw">as</span> <span class="v">pd</span>
+<span class="kw">from</span> <span class="v">arnau</span> <span class="kw">import</span> <span class="cl">Arnau</span>, <span class="v">github</span>
+
+<span class="v">arnau</span> = <span class="cl">Arnau</span>(<span class="v">role</span>=<span class="st">"Data Scientist &amp; Computer Engineer"</span>,
+              <span class="v">focus</span>=[<span class="st">"AI"</span>, <span class="st">"ML"</span>, <span class="st">"Data"</span>, <span class="st">"Systems"</span>])
+<span class="fn">print</span>(<span class="v">arnau</span>)</div></div>
+    <div class="out-row"><div class="prompt"></div><div class="output stream" data-type>&lt;Arnau · Data Scientist &amp; Computer Engineer · Barcelona · ready to ship&gt;</div></div>
+  </section>
+
+  <!-- md: about -->
+  <section class="cell md" id="about" data-sec="About"><div class="prompt"></div><div class="body"><h2>About <small>01</small></h2></div></section>
+
+  <!-- 2: about -->
+  <section class="cell code-cell" data-n="2">
+    <div class="prompt in"><span class="lab">In </span>[<b>2</b>]:</div>
+    <div class="body"><button class="run" aria-label="Run cell">▶</button><div class="code"><span class="v">arnau</span>.<span class="fn">about</span>()</div></div>
+    <div class="out-row"><div class="prompt out"><span class="lab">Out</span>[2]:</div><div class="output stream repr" data-type>I am a Data Scientist &amp; Computer Engineer focused on AI, ML, data &amp; systems.
+I build solutions that improve how people and technology interact.
+
+I have taken solutions from idea to production, delivering them to clients
+with high performance and strong satisfaction.
+
+I focus on reliable, scalable systems that create real impact from day one.</div></div>
+  </section>
+
+  <!-- 3: currently -->
+  <section class="cell code-cell" data-n="3">
+    <div class="prompt in"><span class="lab">In </span>[<b>3</b>]:</div>
+    <div class="body"><button class="run" aria-label="Run cell">▶</button><div class="code"><span class="v">arnau</span>.<span class="v">currently</span></div></div>
+    <div class="out-row"><div class="prompt out"><span class="lab">Out</span>[3]:</div><div class="output stream" data-type><span class="st">'Software Engineer @ Energiot — design, development and optimization of scalable IoT and cloud-based platforms for smart-grid monitoring and real-time data analytics.'</span></div></div>
+  </section>
+
+  <!-- md: experience -->
+  <section class="cell md" id="experience" data-sec="Experience"><div class="prompt"></div><div class="body"><h2>Experience &amp; education <small>02</small></h2>
+    <p>Career path centered on building data-intensive systems, exploring scalable data architectures, and applying data engineering and analytics to drive meaningful insights and decision-making.</p></div></section>
+
+  <!-- 4: experience df -->
+  <section class="cell code-cell" data-n="4">
+    <div class="prompt in"><span class="lab">In </span>[<b>4</b>]:</div>
+    <div class="body"><button class="run" aria-label="Run cell">▶</button><div class="code"><span class="v">timeline</span> = <span class="v">pd</span>.<span class="cl">DataFrame</span>(<span class="v">arnau</span>.<span class="v">timeline</span>)
+<span class="v">timeline</span>.<span class="fn">sort_values</span>(<span class="st">"start"</span>, <span class="v">ascending</span>=<span class="kw">False</span>)</div></div>
+    <div class="out-row"><div class="prompt out"><span class="lab">Out</span>[4]:</div><div class="output">
+      <div class="df-wrap"><table class="df">
+        <thead><tr><th></th><th>period</th><th>role</th><th>organization</th><th>type</th><th>summary</th></tr></thead>
+        <tbody>
+          <tr><th>0</th><td class="m">2026-09 → 2028-07</td><td class="k">Master's in Data Science</td><td>Universitat Politècnica de Catalunya (UPC)</td><td><span class="tag f">upcoming</span></td><td>—</td></tr>
+          <tr><th>1</th><td class="m">2026-05 → now</td><td class="k">Software Engineer</td><td>Energiot Devices SL</td><td><span class="tag">work</span></td><td>Scalable IoT &amp; cloud platforms: backend systems, APIs and real-time data pipelines for ingestion, processing and visualization.</td></tr>
+          <tr><th>2</th><td class="m">2025-02 → 2026-05</td><td class="k">Full Stack Developer Intern</td><td>Energiot Devices SL</td><td><span class="tag">work</span></td><td>Data-driven IoT platforms: scalable data backends for high-frequency sensor data ingestion, processing and visualization.</td></tr>
+          <tr><th>3</th><td class="m">2022-09 → 2026-07</td><td class="k">B.Sc. Computer Engineering</td><td>Universitat Autònoma de Barcelona (UAB)</td><td><span class="tag">degree</span></td><td>—</td></tr>
+          <tr><th>4</th><td class="m">online</td><td class="k">Kaggle courses</td><td>Kaggle</td><td><span class="tag">course</span></td><td>Machine Learning &amp; Deep Learning</td></tr>
+        </tbody>
+      </table></div>
+      <div class="shape">5 rows × 5 columns</div>
+    </div></div>
+  </section>
+
+  <!-- md: projects -->
+  <section class="cell md" id="projects" data-sec="Projects"><div class="prompt"></div><div class="body"><h2>Featured projects <small>03</small></h2>
+    <p>Four public repositories from my GitHub: a systems project built from scratch and three hackathon builds shipped under time pressure — one of them a winner.</p></div></section>
+
+  <!-- 5: projects (GitHub repos) -->
+  <section class="cell code-cell" data-n="5">
+    <div class="prompt in"><span class="lab">In </span>[<b>5</b>]:</div>
+    <div class="body"><button class="run" aria-label="Run cell">▶</button><div class="code"><span class="v">repos</span> = <span class="v">github</span>.<span class="fn">repos</span>(<span class="st">"arnaumunozbarrera"</span>, <span class="v">featured</span>=<span class="kw">True</span>)
+<span class="v">repos</span>.<span class="fn">display</span>(<span class="v">kind</span>=<span class="st">"cards"</span>, <span class="v">highlight</span>=<span class="st">"winner"</span>)</div></div>
+    <div class="out-row"><div class="prompt out"><span class="lab">Out</span>[5]:</div><div class="output">
+      <div class="repos">
+        <article class="repo win">
+          <span class="trophy">🏆 Winner · Grupo Caja Ingenieros Challenge</span>
+          <div class="rh"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 2.5A2.5 2.5 0 0 1 4.5 0h8.75a.75.75 0 0 1 .75.75v12.5a.75.75 0 0 1-.75.75h-2.5a.75.75 0 0 1 0-1.5h1.75v-2h-8a1 1 0 0 0-.714 1.7.75.75 0 1 1-1.072 1.05A2.495 2.495 0 0 1 2 11.5Zm10.5-1h-8a1 1 0 0 0-1 1v6.708A2.486 2.486 0 0 1 4.5 9h8ZM5 12.25a.25.25 0 0 1 .25-.25h3.5a.25.25 0 0 1 .25.25v3.25a.25.25 0 0 1-.4.2l-1.45-1.087a.249.249 0 0 0-.3 0L5.4 15.7a.25.25 0 0 1-.4-.2Z"/></svg><h4><a href="https://github.com/arnaumunozbarrera/Hackaton-UAB-2025" target="_blank" rel="noreferrer">Hackaton-UAB-2025</a></h4><span class="when">Nov 2025</span></div>
+          <p>Banking-coverage optimization across Catalonia: demographic data analysis, graph algorithms and an optimizer for branches and mobile units, served in a Streamlit app with a RAG chatbot.</p>
+          <div class="topics"><span>ai-models</span><span>hackathon</span><span>winner</span></div>
+          <div class="langbar"><i style="width:74.9%;background:#DA5B0B"></i><i style="width:25.1%;background:#3572A5"></i></div>
+          <div class="langs"><span><b style="background:#DA5B0B"></b>Jupyter Notebook <em>74.9%</em></span><span><b style="background:#3572A5"></b>Python <em>25.1%</em></span></div>
+          <div class="links"><a href="https://github.com/arnaumunozbarrera/Hackaton-UAB-2025" target="_blank" rel="noreferrer">repo ↗</a><a href="https://www.linkedin.com/posts/arnau-munoz-barrera_ai-data-hackathon-activity-7393713784063852544-EbBu" target="_blank" rel="noreferrer">winning post ↗</a></div>
+        </article>
+        <article class="repo">
+          <div class="rh"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 2.5A2.5 2.5 0 0 1 4.5 0h8.75a.75.75 0 0 1 .75.75v12.5a.75.75 0 0 1-.75.75h-2.5a.75.75 0 0 1 0-1.5h1.75v-2h-8a1 1 0 0 0-.714 1.7.75.75 0 1 1-1.072 1.05A2.495 2.495 0 0 1 2 11.5Zm10.5-1h-8a1 1 0 0 0-1 1v6.708A2.486 2.486 0 0 1 4.5 9h8ZM5 12.25a.25.25 0 0 1 .25-.25h3.5a.25.25 0 0 1 .25.25v3.25a.25.25 0 0 1-.4.2l-1.45-1.087a.249.249 0 0 0-.3 0L5.4 15.7a.25.25 0 0 1-.4-.2Z"/></svg><h4><a href="https://github.com/arnaumunozbarrera/Hackaton-UPC-2026" target="_blank" rel="noreferrer">Hackaton-UPC-2026</a></h4><span class="when">Apr 2026</span></div>
+          <p>Predictive-maintenance digital twin for the HP Metal Jet S100: component degradation models, a simulation backend with historian storage, and an AI agent plus React dashboard for diagnosis.</p>
+          <div class="topics"><span>ai-models</span><span>digital-twin</span><span>hackathon</span></div>
+          <div class="langbar"><i style="width:80%;background:#3572A5"></i><i style="width:13.4%;background:#f1e05a"></i><i style="width:6.6%;background:#663399"></i></div>
+          <div class="langs"><span><b style="background:#3572A5"></b>Python <em>80.0%</em></span><span><b style="background:#f1e05a"></b>JavaScript <em>13.4%</em></span><span><b style="background:#663399"></b>CSS <em>6.6%</em></span></div>
+          <div class="links"><a href="https://github.com/arnaumunozbarrera/Hackaton-UPC-2026" target="_blank" rel="noreferrer">repo ↗</a></div>
+        </article>
+        <article class="repo">
+          <div class="rh"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 2.5A2.5 2.5 0 0 1 4.5 0h8.75a.75.75 0 0 1 .75.75v12.5a.75.75 0 0 1-.75.75h-2.5a.75.75 0 0 1 0-1.5h1.75v-2h-8a1 1 0 0 0-.714 1.7.75.75 0 1 1-1.072 1.05A2.495 2.495 0 0 1 2 11.5Zm10.5-1h-8a1 1 0 0 0-1 1v6.708A2.486 2.486 0 0 1 4.5 9h8ZM5 12.25a.25.25 0 0 1 .25-.25h3.5a.25.25 0 0 1 .25.25v3.25a.25.25 0 0 1-.4.2l-1.45-1.087a.249.249 0 0 0-.3 0L5.4 15.7a.25.25 0 0 1-.4-.2Z"/></svg><h4><a href="https://github.com/arnaumunozbarrera/Hackaton-UAB-2026" target="_blank" rel="noreferrer">Hackaton-UAB-2026</a></h4><span class="when">Nov 2026</span></div>
+          <p>Tarvia SOC (Deloitte Cyber AI challenge): AI-assisted triage of 11,061 security alerts and 814k log events into traceable, analyst-reviewed tickets.</p>
+          <div class="topics"><span>cybersecurity</span><span>llm</span><span>hackathon</span></div>
+          <div class="langbar"><i style="width:57.8%;background:#e34c26"></i><i style="width:40.3%;background:#3572A5"></i><i style="width:1.9%;background:#f1e05a"></i></div>
+          <div class="langs"><span><b style="background:#e34c26"></b>HTML <em>57.8%</em></span><span><b style="background:#3572A5"></b>Python <em>40.3%</em></span><span><b style="background:#f1e05a"></b>Other <em>1.9%</em></span></div>
+          <div class="links"><a href="https://github.com/arnaumunozbarrera/Hackaton-UAB-2026" target="_blank" rel="noreferrer">repo ↗</a></div>
+        </article>
+        <article class="repo">
+          <div class="rh"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 2.5A2.5 2.5 0 0 1 4.5 0h8.75a.75.75 0 0 1 .75.75v12.5a.75.75 0 0 1-.75.75h-2.5a.75.75 0 0 1 0-1.5h1.75v-2h-8a1 1 0 0 0-.714 1.7.75.75 0 1 1-1.072 1.05A2.495 2.495 0 0 1 2 11.5Zm10.5-1h-8a1 1 0 0 0-1 1v6.708A2.486 2.486 0 0 1 4.5 9h8ZM5 12.25a.25.25 0 0 1 .25-.25h3.5a.25.25 0 0 1 .25.25v3.25a.25.25 0 0 1-.4.2l-1.45-1.087a.249.249 0 0 0-.3 0L5.4 15.7a.25.25 0 0 1-.4-.2Z"/></svg><h4><a href="https://github.com/arnaumunozbarrera/Git-Implementation-Rust" target="_blank" rel="noreferrer">Git-Implementation-Rust</a></h4><span class="when">Feb 2026</span></div>
+          <p>A ground-up implementation of a distributed version control system inspired by Git, written in Rust, with a web front end to explore it.</p>
+          <div class="topics"><span>git</span><span>rust</span><span>version-control</span></div>
+          <div class="langbar"><i style="width:51.2%;background:#dea584"></i><i style="width:32.3%;background:#f1e05a"></i><i style="width:10.2%;background:#663399"></i><i style="width:6.3%;background:#e34c26"></i></div>
+          <div class="langs"><span><b style="background:#dea584"></b>Rust <em>51.2%</em></span><span><b style="background:#f1e05a"></b>JavaScript <em>32.3%</em></span><span><b style="background:#663399"></b>CSS <em>10.2%</em></span><span><b style="background:#e34c26"></b>HTML <em>6.3%</em></span></div>
+          <div class="links"><a href="https://github.com/arnaumunozbarrera/Git-Implementation-Rust" target="_blank" rel="noreferrer">repo ↗</a><a href="https://git-implementation-rust.vercel.app" target="_blank" rel="noreferrer">live demo ↗</a></div>
+        </article>
+      </div>
+      <div class="shape">4 repositories · language share from GitHub</div>
+    </div></div>
+  </section>
+
+  <!-- 6: languages across repos -->
+  <section class="cell code-cell" data-n="6">
+    <div class="prompt in"><span class="lab">In </span>[<b>6</b>]:</div>
+    <div class="body"><button class="run" aria-label="Run cell">▶</button><div class="code">(<span class="v">repos</span>.<span class="fn">languages</span>().<span class="fn">sum</span>().<span class="fn">div</span>(<span class="nu">1e3</span>)
+      .<span class="fn">sort_values</span>(<span class="v">ascending</span>=<span class="kw">False</span>)
+      .<span class="v">plot</span>.<span class="fn">barh</span>(<span class="v">title</span>=<span class="st">"Code across featured repos (KB)"</span>))</div></div>
+    <div class="out-row"><div class="prompt out"><span class="lab">Out</span>[6]:</div><div class="output"><div class="chart" id="chartStack"></div></div></div>
+  </section>
+
+  <!-- md: skills -->
+  <section class="cell md" id="skills" data-sec="Skills"><div class="prompt"></div><div class="body"><h2>Skills <small>04</small></h2></div></section>
+
+  <!-- 7: toolkit by type -->
+  <section class="cell code-cell" data-n="7">
+    <div class="prompt in"><span class="lab">In </span>[<b>7</b>]:</div>
+    <div class="body"><button class="run" aria-label="Run cell">▶</button><div class="code"><span class="v">arnau</span>.<span class="v">toolkit</span>.<span class="fn">groupby</span>(<span class="st">"type"</span>)  <span class="cm"># ADV / INT = proficiency</span></div></div>
+    <div class="out-row"><div class="prompt out"><span class="lab">Out</span>[7]:</div><div class="output">
+      <div class="tk">
+        <div class="tk-g"><h5>Languages</h5><div class="toolkit">
+          <figure data-lv="ADV"><img src="assets/icons/python.svg" alt="" /><figcaption>Python</figcaption></figure>
+          <figure><img src="assets/icons/r.svg" alt="" /><figcaption>R</figcaption></figure>
+          <figure><img class="bk" src="assets/icons/rust.svg" alt="" /><figcaption>Rust</figcaption></figure>
+        </div></div>
+        <div class="tk-g"><h5>ML &amp; data<small>modeling · analysis · viz</small></h5><div class="toolkit">
+          <figure><img src="assets/icons/pytorch.svg" alt="" /><figcaption>PyTorch</figcaption></figure>
+          <figure><img src="assets/icons/numpy.svg" alt="" /><figcaption>NumPy</figcaption></figure>
+          <figure><img src="assets/icons/polars.svg" alt="" /><figcaption>Polars</figcaption></figure>
+          <figure><img src="assets/icons/tableau.svg" alt="" /><figcaption>Tableau</figcaption></figure>
+        </div></div>
+        <div class="tk-g"><h5>Pipelines &amp; cloud</h5><div class="toolkit">
+          <figure><img src="assets/icons/airflow.svg" alt="" /><figcaption>Airflow</figcaption></figure>
+          <figure><img class="wt" src="assets/icons/aws.svg" alt="" /><figcaption>AWS</figcaption></figure>
+          <figure data-lv="INT"><img src="assets/icons/docker.svg" alt="" /><figcaption>Docker</figcaption></figure>
+          <figure data-lv="INT"><img src="assets/icons/nginx.svg" alt="" /><figcaption>NGINX</figcaption></figure>
+        </div></div>
+        <div class="tk-g"><h5>Databases</h5><div class="toolkit">
+          <figure data-lv="ADV"><img src="assets/icons/postgresql.svg" alt="" /><figcaption>PostgreSQL</figcaption></figure>
+          <figure data-lv="ADV"><img src="assets/icons/mongodb.svg" alt="" /><figcaption>MongoDB</figcaption></figure>
+          <figure data-lv="INT"><img src="assets/icons/oracle.svg" alt="" /><figcaption>Oracle</figcaption></figure>
+        </div></div>
+        <div class="tk-g"><h5>Dev &amp; design</h5><div class="toolkit">
+          <figure data-lv="ADV"><img src="assets/icons/git.svg" alt="" /><figcaption>Git</figcaption></figure>
+          <figure><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1C5.923 1 1 5.923 1 12c0 4.867 3.149 8.979 7.521 10.436.55.096.756-.233.756-.522 0-.262-.013-1.128-.013-2.049-2.764.509-3.479-.674-3.699-1.292-.124-.317-.66-1.293-1.127-1.554-.385-.207-.936-.715-.014-.729.866-.014 1.485.797 1.691 1.128.99 1.663 2.571 1.196 3.204.907.096-.715.385-1.196.701-1.471-2.448-.275-5.005-1.224-5.005-5.432 0-1.196.426-2.186 1.128-2.956-.111-.275-.496-1.402.11-2.915 0 0 .921-.288 3.024 1.128a10.193 10.193 0 0 1 2.75-.371c.936 0 1.871.123 2.75.371 2.104-1.43 3.025-1.128 3.025-1.128.605 1.513.221 2.64.111 2.915.701.77 1.127 1.747 1.127 2.956 0 4.222-2.571 5.157-5.019 5.432.399.344.743 1.004.743 2.035 0 1.471-.014 2.654-.014 3.025 0 .289.206.632.756.522C19.851 20.979 23 16.854 23 12c0-6.077-4.922-11-11-11Z"/></svg><figcaption>GitHub</figcaption></figure>
+          <figure data-lv="INT"><img src="assets/icons/figma.svg" alt="" /><figcaption>Figma</figcaption></figure>
+        </div></div>
+      </div>
+    </div></div>
+  </section>
+
+  <!-- md: certifications -->
+  <section class="cell md" id="certifications" data-sec="Certifications"><div class="prompt"></div><div class="body"><h2>Certifications <small>05</small></h2></div></section>
+
+  <!-- 8: certs -->
+  <section class="cell code-cell" data-n="8">
+    <div class="prompt in"><span class="lab">In </span>[<b>8</b>]:</div>
+    <div class="body"><button class="run" aria-label="Run cell">▶</button><div class="code"><span class="v">certs</span> = <span class="v">pd</span>.<span class="cl">DataFrame</span>(<span class="v">arnau</span>.<span class="v">certifications</span>)
+<span class="v">certs</span>.<span class="fn">highlight</span>(<span class="st">"hackathon"</span>)   <span class="cm"># pinned on top, not repeated below</span>
+<span class="v">certs</span>.<span class="fn">drop</span>(<span class="st">"hackathon"</span>).<span class="fn">sort_values</span>(<span class="st">"year"</span>, <span class="v">ascending</span>=<span class="kw">False</span>)</div></div>
+    <div class="out-row"><div class="prompt out"><span class="lab">Out</span>[8]:</div><div class="output">
+      <figure class="feat"><svg class="award" viewBox="0 0 340 150" role="img" aria-labelledby="awT"><title id="awT">Awards · November 2025 · UAB Hackathon Winner — Grupo Caja Ingenieros Challenge</title>
+        <defs>
+          <linearGradient id="awBg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2a1a1e"/><stop offset=".55" stop-color="#211a1d"/><stop offset="1" stop-color="#1a1619"/></linearGradient>
+          <radialGradient id="awGlow" cx=".78" cy="0" r=".7"><stop offset="0" stop-color="#ff5b4a" stop-opacity=".26"/><stop offset="1" stop-color="#ff5b4a" stop-opacity="0"/></radialGradient>
+          <linearGradient id="awRule" gradientUnits="userSpaceOnUse" x1="98" y1="0" x2="200" y2="0"><stop offset="0" stop-color="#ff5b4a" stop-opacity=".55"/><stop offset="1" stop-color="#ff5b4a" stop-opacity="0"/></linearGradient>
+          <linearGradient id="awBar" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff5b4a"/><stop offset=".6" stop-color="#ef2939"/><stop offset="1" stop-color="#8f1425"/></linearGradient>
+          <filter id="awBlur" x="-200%" y="-50%" width="500%" height="200%"><feGaussianBlur stdDeviation="3.5"/></filter>
+        </defs>
+        <rect x=".5" y=".5" width="339" height="149" rx="16" fill="url(#awBg)"/>
+        <rect x=".5" y=".5" width="339" height="149" rx="16" fill="url(#awGlow)"/>
+        <rect x=".5" y=".5" width="339" height="149" rx="16" fill="none" stroke="#ffffff1f"/>
+        <path d="M17 1.5h306" stroke="#ffffff14"/>
+        <text x="26" y="50" fill="#ff5b4a" font-family="'DM Mono',monospace" font-weight="500" font-size="13" letter-spacing="1.82">AWARDS</text>
+        <line x1="98" y1="45.5" x2="200" y2="45.5" stroke="url(#awRule)"/>
+        <text x="314" y="50" text-anchor="end" fill="#8791a3" font-family="'DM Mono',monospace" font-weight="500" font-size="11" letter-spacing="1.54">NOVEMBER 2025</text>
+        <rect x="26" y="68" width="4" height="46" rx="2" fill="#ef2939" opacity=".55" filter="url(#awBlur)"/>
+        <rect x="26" y="68" width="4" height="46" rx="2" fill="url(#awBar)"/>
+        <text x="46" y="88" fill="#f0f1f3" font-family="'Space Grotesk',sans-serif" font-weight="600" font-size="20" letter-spacing="-.6">UAB Hackathon Winner</text>
+        <text x="46" y="110" fill="#e2e4e9" font-family="'Space Grotesk',sans-serif" font-size="14">Grupo Caja Ingenieros Challenge</text>
+        <image href="assets/icons/hackathon-logo.png" x="274" y="71" width="40" height="40" preserveAspectRatio="xMidYMid meet"/>
+      </svg></figure>
+      <div class="df-wrap"><table class="df">
+        <thead><tr><th></th><th>preview</th><th>certificate</th><th>issuer</th><th>year</th><th>area</th></tr></thead>
+        <tbody>
+          <tr><th>0</th><td><a href="assets/certs/MidToML.png" target="_blank"><img class="th" src="assets/certs/MidToML.png" alt="" loading="lazy" /></a></td><td class="k">Intermediate Machine Learning</td><td>Kaggle</td><td class="m">2026</td><td><span class="tag">programming</span></td></tr>
+          <tr><th>1</th><td><a href="assets/certs/IntroToDeepLearning.png" target="_blank"><img class="th" src="assets/certs/IntroToDeepLearning.png" alt="" loading="lazy" /></a></td><td class="k">Intro to Deep Learning</td><td>Kaggle</td><td class="m">2026</td><td><span class="tag">programming</span></td></tr>
+          <tr><th>2</th><td><a href="assets/certs/DataCleaning.png" target="_blank"><img class="th" src="assets/certs/DataCleaning.png" alt="" loading="lazy" /></a></td><td class="k">Data Cleaning</td><td>Kaggle</td><td class="m">2026</td><td><span class="tag">programming</span></td></tr>
+          <tr><th>3</th><td><a href="assets/certs/McKinseyProgram.jpeg" target="_blank"><img class="th" src="assets/certs/McKinseyProgram.jpeg" alt="" loading="lazy" /></a></td><td class="k">The McKinsey Way</td><td>McKinsey &amp; Company</td><td class="m">2025</td><td><span class="tag">others</span></td></tr>
+          <tr><th>4</th><td><a href="assets/certs/EnglishCertificate.png" target="_blank"><img class="th" src="assets/certs/EnglishCertificate.png" alt="" loading="lazy" /></a></td><td class="k">English C1</td><td>Cambridge</td><td class="m">2024</td><td><span class="tag">languages</span></td></tr>
+        </tbody>
+      </table></div>
+      <div class="shape">5 rows × 5 columns · featured: UAB Hackathon winner</div>
+    </div></div>
+  </section>
+
+  <!-- md: contact -->
+  <section class="cell md" id="contact" data-sec="Contact"><div class="prompt"></div><div class="body"><h2>Contact <small>06</small></h2></div></section>
+
+  <!-- 9: contact -->
+  <section class="cell code-cell" data-n="9">
+    <div class="prompt in"><span class="lab">In </span>[<b>9</b>]:</div>
+    <div class="body"><button class="run" aria-label="Run cell">▶</button><div class="code"><span class="v">arnau</span>.<span class="fn">contact</span>()</div></div>
+    <div class="out-row"><div class="prompt out"><span class="lab">Out</span>[9]:</div><div class="output">
+      <div class="dict repr">{<span class="st">'email'</span>:    <a href="mailto:arnaumunozbarrera@gmail.com">'arnaumunozbarrera@gmail.com'</a>,
+ <span class="st">'linkedin'</span>: <a href="https://www.linkedin.com/in/arnau-munoz-barrera" target="_blank" rel="noreferrer">'linkedin.com/in/arnau-munoz-barrera'</a>,
+ <span class="st">'github'</span>:   <a href="https://github.com/arnaumunozbarrera" target="_blank" rel="noreferrer">'github.com/arnaumunozbarrera'</a>,
+ <span class="st">'cv'</span>:       <a href="assets/CV.pdf" target="_blank">'assets/CV.pdf'</a>}</div>
+      <div class="cta"><a class="p" href="mailto:arnaumunozbarrera@gmail.com">✉ Send an email</a><a href="assets/CV.pdf" target="_blank">⤓ Download CV</a><a href="https://www.linkedin.com/in/arnau-munoz-barrera" target="_blank" rel="noreferrer">LinkedIn ↗</a></div>
+    </div></div>
+  </section>
+
+  <!-- empty cell -->
+  <section class="cell code-cell sel" data-n="" id="lastCell">
+    <div class="prompt in"><span class="lab">In </span>[ ]:</div>
+    <div class="body"><div class="code"><span class="cm"># your idea here → let's build it together</span><span class="caret"></span></div></div>
+  </section>
+</main>
+
+<div class="modal" id="connectModal" aria-hidden="true">
+  <div class="dialog" role="dialog" aria-modal="true" aria-labelledby="connectTitle">
+    <div class="dh"><i></i><i></i><i></i><span>new_cell.ipynb</span><button class="x" id="connectClose" aria-label="Close">×</button></div>
+    <div class="db">
+      <div class="kick">// Let's build the next cell together</div>
+      <h3 id="connectTitle">Want to be part of what comes next?</h3>
+      <p>I'm always open to new opportunities, collaborations and conversations about data, AI and well-engineered systems.</p>
+      <p>Whether you have a role in mind, a project that needs a data-driven approach, or simply an idea worth exploring, I'd be glad to hear from you.</p>
+      <div class="acts">
+        <a class="p" href="mailto:arnaumunozbarrera@gmail.com?subject=Let%27s%20connect%20%E2%80%94%20via%20your%20portfolio">✉ Get in touch</a>
+        <a href="https://www.linkedin.com/in/arnau-munoz-barrera" target="_blank" rel="noreferrer">LinkedIn ↗</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<footer class="status">
+  <span>Mode: <b>Command</b></span><span class="h">Cells: <b id="sCells">9</b></span><span>Kernel: <b id="sK">idle</b></span><span class="r h">UTF-8 · Python 3.12 · ARNAU</span>
+</footer>
+
+<script src="script.js" defer></script>
+</body>
+</html>
