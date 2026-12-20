@@ -1,29 +1,6 @@
 (() => {
   const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-  /* ---------- charts (SVG barh) ---------- */
-  const NS = 'http://www.w3.org/2000/svg';
-  const barh = (el, { title, data, max, ticks, tickLabel, legend }) => {
-    const W = 720, rowH = 26, top = 34, left = 128, right = 40, H = top + data.length * rowH + 26;
-    const x = v => left + (W - left - right) * v / max;
-    let s = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${title}"><text class="ttl" x="${left}" y="16">${title}</text>`;
-    ticks.forEach(t => { s += `<line class="grid" x1="${x(t)}" x2="${x(t)}" y1="${top - 6}" y2="${H - 22}"/><text x="${x(t)}" y="${H - 6}" text-anchor="middle">${tickLabel ? tickLabel(t) : t}</text>`; });
-    data.forEach((d, i) => {
-      const y = top + i * rowH;
-      s += `<text class="lbl" x="${left - 10}" y="${y + 15}" text-anchor="end">${d.k}</text>`;
-      s += `<rect class="barr" x="${left}" y="${y + 3}" width="${x(d.v) - left}" height="${rowH - 9}" rx="2" fill="${d.c || 'var(--red)'}" style="animation-delay:${i * 60}ms"><title>${d.k}: ${d.t || d.v}</title></rect>`;
-      s += `<text x="${x(d.v) + 6}" y="${y + 15}">${d.t || d.v}</text>`;
-    });
-    s += '</svg>';
-    el.innerHTML = s + (legend ? `<div class="legend">${legend.map(([c, n]) => `<span><i style="background:${c}"></i>${n}</span>`).join('')}</div>` : '');
-  };
-  // bytes per language summed over the 4 featured repos (GitHub languages API), in KB
-  barh(document.getElementById('chartStack'), {
-    title: 'Code across featured repos (KB)', max: 1100, ticks: [0, 250, 500, 750, 1000],
-    data: [['Python', 1044], ['HTML', 827], ['Rust', 302], ['JavaScript', 279], ['Jupyter Notebook', 182], ['CSS', 103]]
-      .map(([k, v], i) => ({ k, v, t: `${v.toLocaleString('en')} KB`, c: i === 0 ? 'var(--coral)' : 'var(--red)' }))
-  });
-
   /* ---------- kernel simulation ---------- */
   const cells = [...document.querySelectorAll('.code-cell[data-n]:not(#lastCell)')];
   const all = [...document.querySelectorAll('.cell')];
@@ -128,9 +105,15 @@
   addEventListener('scroll', () => { if (!ticking) { ticking = true; requestAnimationFrame(spy); } }, { passive: true });
   addEventListener('resize', spy); spy();
 
+  /* sticky header height → scroll offsets (taller on mobile) */
+  const hdr = document.getElementById('hdr');
+  const setHdr = () => document.documentElement.style.setProperty('--hdr', `${hdr.offsetHeight}px`);
+  setHdr(); addEventListener('resize', setHdr);
+  if ('ResizeObserver' in window) new ResizeObserver(setHdr).observe(hdr);
+
   /* ---------- theme ---------- */
   const th = document.getElementById('theme');
-  const setTheme = p => { document.body.classList.toggle('paper', p); th.textContent = p ? '◐ Dark' : '◐ Light'; try { localStorage.setItem('nbPaper', p ? '1' : ''); } catch (e) {} };
+  const setTheme = p => { document.body.classList.toggle('paper', p); th.innerHTML = `◐<span class="lbl"> ${p ? 'Dark' : 'Light'}</span>`; th.setAttribute('aria-label', `Switch to ${p ? 'dark' : 'light'} theme`); try { localStorage.setItem('nbPaper', p ? '1' : ''); } catch (e) {} };
   try { setTheme(!!localStorage.getItem('nbPaper')); } catch (e) {}
   th.onclick = () => setTheme(!document.body.classList.contains('paper'));
 

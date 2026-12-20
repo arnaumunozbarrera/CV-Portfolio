@@ -41,14 +41,18 @@ body.busy .kernel .dot{background:var(--red);border-color:var(--red);box-shadow:
 .rail a.on{height:22px;border-radius:5px;background:var(--red);border-color:var(--red);box-shadow:0 0 12px #ef293977}
 .rail a span{position:absolute;right:18px;top:50%;transform:translate(6px,-50%);opacity:0;pointer-events:none;white-space:nowrap;font:400 10.5px var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--white);background:var(--panel);border:1px solid var(--line2);padding:3px 8px;border-radius:4px;transition:opacity .2s,transform .2s}
 .rail a:hover span,.rail a:focus-visible span{opacity:1;transform:translate(0,-50%)}
-[data-sec]{scroll-margin-top:140px}
+[data-sec]{scroll-margin-top:calc(var(--hdr,128px) + 12px)}
+.cell{scroll-margin-top:calc(var(--hdr,128px) + 10px);scroll-margin-bottom:40px}
 .tools{display:flex;align-items:center;gap:6px;padding:7px 22px 9px;border-top:1px solid var(--line);overflow-x:auto;scrollbar-width:none}
 .tools button,.tools .tbtn{display:inline-flex;align-items:center;justify-content:center;gap:6px;font:400 12px var(--mono);color:var(--text);background:var(--cellIn);border:1px solid var(--line2);border-radius:5px;height:28px;min-width:30px;padding:0 9px;cursor:pointer;white-space:nowrap;text-decoration:none;transition:border-color .2s,color .2s,background .2s}
 .tools .tbtn{width:30px;padding:0}
 .tools .tbtn svg{width:15px;height:15px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
-.tools button:hover,.tools .tbtn:hover{border-color:var(--coral);color:var(--coral)}
+.tools button,.tools .tbtn{touch-action:manipulation;-webkit-tap-highlight-color:transparent;flex:none}
+@media (hover:hover){.tools button:hover,.tools .tbtn:hover{border-color:var(--coral);color:var(--coral)}}
+.tools button:active,.tools .tbtn:active,.tools button:focus-visible,.tools .tbtn:focus-visible{border-color:var(--coral);color:var(--coral)}
 .tools button.primary{background:var(--red);border-color:var(--red);color:#fff;font-weight:500}
-.tools button.primary:hover{background:var(--coral);color:#fff}
+@media (hover:hover){.tools button.primary:hover{background:var(--coral);color:#fff}}
+.tools button.primary:active{background:var(--coral);color:#fff}
 .tools .sep{width:1px;height:18px;background:var(--line2);margin:0 4px}
 .tools .spacer{flex:1;min-width:8px}
 
@@ -215,9 +219,12 @@ body.paper .feat svg.award{box-shadow:0 12px 26px #2a1a1e33}
   .menu{padding:0 8px 6px}
   .repos{grid-template-columns:1fr}
   .tk-g{grid-template-columns:1fr;gap:8px}.tk-g h5{padding-top:0}
-  .tools .spacer{flex:0 0 4px}
+  .tools .spacer{min-width:4px}
   .rail{right:6px}.rail a span{display:none}
-  .tools{padding:7px 14px}
+  .tools{padding:7px 12px;gap:5px}
+  .tools button,.tools .tbtn{height:34px;min-width:34px}.tools .tbtn{width:34px}
+  .tools .tbtn svg{width:17px;height:17px}
+  .tools .sep{margin:0 2px}
   .nb{padding:16px 10px 90px}
   .cell,.out-row,.md{grid-template-columns:44px minmax(0,1fr)}
   .prompt{font-size:10px;padding-right:6px}
@@ -226,4 +233,5 @@ body.paper .feat svg.award{box-shadow:0 12px 26px #2a1a1e33}
   .hero{grid-template-columns:1fr}.hero img{width:110px;height:110px;order:-1}
   .status .h{display:none}
 }
+@media (max-width:480px){.tools .lbl{display:none}.tools button{padding:0 8px;font-size:14px}}
 @media (prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}

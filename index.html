@@ -4,13 +4,16 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>arnau_portfolio.ipynb — Arnau Muñoz Barrera</title>
+<link rel="icon" href="favicon.ico" sizes="any" />
+<link rel="icon" type="image/png" href="assets/me/favicon.png" />
+<link rel="apple-touch-icon" href="assets/me/apple-touch-icon.png" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=DM+Mono:ital,wght@0,300;0,400;0,500;1,400&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
 <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-<header class="top">
+<header class="top" id="hdr">
   <div class="bar1">
     <div>
       <div class="fname">arnau_portfolio.ipynb</div>
@@ -27,9 +30,9 @@
     <button class="tbtn" title="Move down" id="down" aria-label="Next cell"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg></button>
     <span class="sep"></span>
     <button class="tbtn" id="restart" title="Restart kernel &amp; clear outputs" aria-label="Restart"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12a8 8 0 1 1-2.34-5.66M20 4v5h-5"/></svg></button>
-    <button id="runAll" class="primary" title="Restart &amp; run all">⏩ Run all</button>
+    <button id="runAll" class="primary" title="Restart &amp; run all" aria-label="Run all">⏩<span class="lbl"> Run all</span></button>
     <span class="spacer"></span>
-    <button id="theme" title="Toggle light / dark theme">◐ Light</button>
+    <button id="theme" title="Toggle light / dark theme" aria-label="Switch to light theme">◐<span class="lbl"> Light</span></button>
   </div>
   <div class="progress" id="progress"></div>
 </header>
@@ -169,7 +172,7 @@ I focus on reliable, scalable systems that create real impact from day one.</div
   <!-- 7: toolkit by type -->
   <section class="cell code-cell" data-n="7">
     <div class="prompt in"><span class="lab">In </span>[<b>7</b>]:</div>
-    <div class="body"><button class="run" aria-label="Run cell">▶</button><div class="code"><span class="v">arnau</span>.<span class="v">toolkit</span>.<span class="fn">groupby</span>(<span class="st">"type"</span>)  <span class="cm"># ADV / INT = proficiency</span></div></div>
+    <div class="body"><button class="run" aria-label="Run cell">▶</button><div class="code"><span class="v">arnau</span>.<span class="v">toolkit</span>.<span class="fn">groupby</span>(<span class="st">"type"</span>) </div></div>
     <div class="out-row"><div class="prompt out"><span class="lab">Out</span>[7]:</div><div class="output">
       <div class="tk">
         <div class="tk-g"><h5>Languages</h5><div class="toolkit">
